@@ -1,0 +1,8 @@
+<form method="POST">
+  <input type="number" name="year" placeholder="Enter Year" required>
+  <button type="submit">Check Temperature</button>
+</form>
+
+{% if result %}
+<h3>Average Temperature: {{ result }} °C</h3>
+{% endif %}

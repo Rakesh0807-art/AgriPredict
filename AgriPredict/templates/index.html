@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+
+    <!-- LEFT CONTENT -->
+    <div class="hero-left">
+        <h1>
+            Smart Agriculture <br>
+            <span>with AI Predictions</span>
+        </h1>
+
+        <p>
+            Revolutionize your farming with cutting-edge AI technology.
+            Get accurate crop yield predictions, disease alerts,
+            fertilizer recommendations, and weather forecasts — all in one platform.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="/crop" class="btn primary">Start Predicting</a>
+            <a href="/about" class="btn outline">Learn More</a>
+        </div>
+    </div>
+
+    <!-- RIGHT FLOATING CARDS -->
+    <div class="hero-right">
+        <div class="info-card">
+            🌱 <strong>95% Accuracy</strong>
+        </div>
+
+        <div class="info-card">
+            🦠 <strong>Disease Detection</strong>
+        </div>
+
+        <div class="info-card">
+            🌤 <strong>Weather Forecast</strong>
+        </div>
+    </div>
+
+</section>
+
+{% endblock %}

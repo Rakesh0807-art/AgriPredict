@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Crop Recommendation</h2>
+
+<form method="POST">
+
+    <label>Soil Type</label><br>
+    <select name="soil" required>
+        <option value="Black">Black Soil</option>
+        <option value="Red">Red Soil</option>
+        <option value="Sandy">Sandy Soil</option>
+        <option value="Alluvial">Alluvial Soil</option>
+    </select><br><br>
+
+    <label>Season</label><br>
+    <select name="season" required>
+        <option value="Kharif">Kharif</option>
+        <option value="Rabi">Rabi</option>
+        <option value="Zaid">Zaid</option>
+    </select><br><br>
+
+    <label>Rainfall (mm)</label><br>
+    <input type="number" name="rainfall" required><br><br>
+
+    <button type="submit">Recommend Crop</button>
+</form>
+
+{% if result %}
+<h3>Recommended Crop: {{ result }}</h3>
+{% endif %}
+
+{% endblock %}

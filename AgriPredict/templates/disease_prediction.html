@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Disease Risk Prediction</h2>
+
+<form method="POST">
+    <select name="crop" required>
+        <option value="0">Rice</option>
+        <option value="1">Wheat</option>
+        <option value="2">Potato</option>
+    </select><br><br>
+
+    <input type="number" step="any" name="rain" placeholder="Rainfall (mm)" required><br><br>
+    <input type="number" step="any" name="humidity" placeholder="Humidity (%)" required><br><br>
+    <input type="number" step="any" name="temp" placeholder="Temperature (°C)" required><br><br>
+
+    <button type="submit">Check Disease Risk</button>
+</form>
+
+{% if result is not none %}
+<h3>Disease Risk Level: {{ result }}</h3>
+{% endif %}
+
+{% endblock %}

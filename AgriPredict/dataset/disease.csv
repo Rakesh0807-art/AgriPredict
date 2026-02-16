@@ -1,0 +1,4 @@
+crop,rainfall,humidity,temperature,risk
+Rice,120,80,28,High
+Wheat,40,60,22,Low
+Potato,90,75,25,Medium
